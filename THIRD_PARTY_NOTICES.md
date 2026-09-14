@@ -37,10 +37,9 @@ for this project (`soft_tick`, and the title-theme set `mc_title_glass_harmonium
 only `soft_tick` is audible in the shipped loop). ElevenLabs output is used under
 the generating account's plan terms; it is not CC0.
 
-## Audit Status
+## Provenance
 
-The 2026-09-09 retained-audio audit maps all 54 shipped audio files to retained
-outputs or build-source references. Original synthesis and composition with
-ChatGPT 5.6 Sol are distinct from the third-party sample material credited
-above. Source-reference evidence is not a reproducible-build proof or an
-independent legal audit.
+Original synthesis and composition (with ChatGPT 5.6 Sol) are distinct from
+the third-party sample material credited above. Every shipped audio file maps
+to a retained output or a build-source reference in the project's records.
+That is a provenance trail, not a reproducible-build proof or a legal audit.
